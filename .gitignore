@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.eggs/
+*.egg
+.env
+.venv/
+venv/
+models/
+eda_output/
+evaluation_output/
+*.h5
+*.keras
+*.joblib
+.DS_Store
